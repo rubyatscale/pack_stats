@@ -39,3 +39,7 @@ RSpec/NotToNot:
 
 Style/BlockDelimiters:
   Enabled: true
+
+Style/StringLiterals:
+  Enabled: true
+  EnforcedStyle: double_quotes
