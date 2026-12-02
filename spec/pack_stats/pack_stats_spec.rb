@@ -367,6 +367,7 @@ module PackStats
 
       context "with two packages owned by different teams" do
         include_context "when team names are based off of file names"
+
         before do
           write_file("empty_file.rb")
           write_file("packs/package_2/app/some_package_file.rb")
@@ -2011,6 +2012,7 @@ module PackStats
 
       context "with a protected package" do
         include_context "with only one team"
+
         before do
           write_file(
             "packs/package_2/app/public/untyped_file.rb",
